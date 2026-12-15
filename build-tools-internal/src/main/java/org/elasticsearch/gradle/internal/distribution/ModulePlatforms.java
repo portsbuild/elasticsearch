@@ -24,6 +24,7 @@ public final class ModulePlatforms {
     private static final List<String> DIRECTORIES = List.of(
         "linux-x86_64",
         "linux-aarch64",
+        "freebsd-x86_64",
         "windows-x86_64",
         "darwin-x86_64",
         "darwin-aarch64"
